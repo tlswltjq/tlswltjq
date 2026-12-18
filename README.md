@@ -28,7 +28,7 @@ Java·Kotlin과 Spring Boot로 서버를 만듭니다.
 
 `Kotlin` `Spring Boot` `Spring Cloud Gateway` `Spring Data JPA` `MySQL` `Redis`
 
-**[간편 송금 페이 서버](https://github.com/tlswltjq/minipay)** · 개인 프로젝트 · 2026.02 ~ 2026.04
+**간편 송금 페이 서버** · 개인 프로젝트 · 2026.02 ~ 2026.04 · 저장소 비공개
 
 - 같은 계좌에 동시에 들어온 입출금이 서로를 덮어써 잔액이 틀어졌습니다. 잔액을 UPDATE 한 문장에서 더하고 빼도록 바꾸고, 낙관적 락·비관적 락 방식도 구현해 같은 부하로 비교했습니다.
 - 계속 실패하는 입금이 다른 송금을 밀어내지 않도록, 정해진 횟수까지만 다시 시도하고 넘으면 보낸 사람에게 돈을 돌려주게 했습니다.
@@ -41,6 +41,7 @@ Java·Kotlin과 Spring Boot로 서버를 만듭니다.
 
 - 큰 영상이 API 서버를 거치지 않도록 Presigned URL로 S3에 바로 올리고, Kafka 알림을 받은 Python 워커가 FFmpeg로 변환하게 했습니다.
 - 영상 업로드가 끝나기 전에 뉴스를 작성하면 영상을 찾지 못하던 오류를, 업로드 URL을 발급할 때 영상 정보를 먼저 저장하도록 바꿔 고쳤습니다.
+- 제가 올린 PR: [영상 업로드·변환 파이프라인](https://github.com/prgrms-web-devcourse-final-project/WEB6_8_FiveLogic_BE/pull/79) · [WebRTC 시그널링](https://github.com/prgrms-web-devcourse-final-project/WEB6_8_FiveLogic_BE/pull/184) · [업로드 URL 발급 시 영상 정보 먼저 저장](https://github.com/prgrms-web-devcourse-final-project/WEB6_8_FiveLogic_BE/pull/287)
 
 `Java 21` `Spring Boot` `WebSocket(STOMP)` `Kafka` `AWS S3` `FFmpeg`
 
