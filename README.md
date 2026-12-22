@@ -5,6 +5,8 @@ Java·Kotlin과 Spring Boot로 서버를 만듭니다.
 
 연락처: wltjq1203@icloud.com
 
+**[이력서 PDF 다운로드](https://github.com/tlswltjq/tlswltjq/raw/main/resume.pdf)**
+
 <br>
 
 ### 프로젝트
